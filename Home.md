@@ -28,6 +28,6 @@
 
 **Allocated Server RAM:** 5GB Recommended for 1 - 5 Players, 1GB for every player after that
 
-**Java:** [16](https://adoptopenjdk.net/?variant=openjdk16&jvmVariant=hotspot)
+**Java:** [17](https://adoptium.net/?variant=openjdk17&jvmVariant=hotspot)
 
 **Server Host:** [Bisect Hosting](https://www.bisecthosting.com/LunaPixel)
