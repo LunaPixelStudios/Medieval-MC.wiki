@@ -20,14 +20,10 @@
 
 [Patreon](https://www.patreon.com/SharkieTV)
 
-### **Recommended**
+### **Versions**
 
-**World Type:** Default
+[1.16.5 [FORGE]](https://github.com/LunaPixelStudios/Medieval-Minecraft/wiki/1.16.5-%5BFORGE%5D)
 
-**Allocated Client RAM:** 6GB
+[1.18.1 [FABRIC]](https://github.com/LunaPixelStudios/Medieval-Minecraft/wiki/1.18.1-%5BFABRIC%5D)
 
-**Allocated Server RAM:** 5GB Recommended for 1 - 5 Players, 1GB for every player after that
-
-**Java:** [17](https://adoptium.net/?variant=openjdk17&jvmVariant=hotspot)
-
-**Server Host:** [Bisect Hosting](https://www.bisecthosting.com/LunaPixel)
+[1.18.1 [FORGE]](https://github.com/LunaPixelStudios/Medieval-Minecraft/wiki/1.18.1-%5BFORGE%5D)
