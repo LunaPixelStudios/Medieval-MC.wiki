@@ -1,3 +1,5 @@
+[Performance Guide](https://github.com/LunaPixelStudios/Better-MC/wiki/Performance-Guide)
+
 ### General
 
 [How to Play](https://www.youtube.com/watch?v=P3hd9MKWvXw)
@@ -19,11 +21,3 @@
 [Paypal](https://www.paypal.com/donate/?hosted_button_id=3RNWQHFB7RE9J)
 
 [Patreon](https://www.patreon.com/SharkieTV)
-
-### **Versions**
-
-[1.16.5 [FORGE]](https://github.com/LunaPixelStudios/Medieval-Minecraft/wiki/1.16.5-%5BFORGE%5D)
-
-[1.18.1 [FABRIC]](https://github.com/LunaPixelStudios/Medieval-Minecraft/wiki/1.18.1-%5BFABRIC%5D)
-
-[1.18.1 [FORGE]](https://github.com/LunaPixelStudios/Medieval-Minecraft/wiki/1.18.1-%5BFORGE%5D)
