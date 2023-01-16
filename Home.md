@@ -14,10 +14,10 @@
 
 [Mods List](https://www.curseforge.com/minecraft/modpacks/medieval-minecraft-new/relations/dependencies)
 
-[Discord](https://discord.gg/8ZmhaPPbjE)
+[Discord](https://lunapixel.studio/discord)
 
 ### **Support Me**
 
 [Paypal](https://www.paypal.com/donate/?hosted_button_id=3RNWQHFB7RE9J)
 
-[Patreon](https://www.patreon.com/SharkieTV)
+[Patreon](https://www.patreon.com/SHXRKIE)
