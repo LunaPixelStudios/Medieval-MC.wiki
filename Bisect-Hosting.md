@@ -7,7 +7,9 @@ Use the code **"LunaPixel"** to get **25% off** your first month on any of
 **BisectHosting Gaming Servers** ➔ <https://www.bisecthosting.com/LunaPixel>
 
 **5GB Recommended**for 1 - 5 Players
+
 **1GB Recommended**for every player after that
+
 **Pre Generate your world so you don't experience lag**
 
 Still not sure if you think **BisectHosting** is the right **Hosting Service?**
