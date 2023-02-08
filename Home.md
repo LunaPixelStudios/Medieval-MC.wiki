@@ -5,7 +5,7 @@
 
 [How to Play](https://www.youtube.com/watch?v=P3hd9MKWvXw)
 
-[Hosting a Server](https://www.bisecthosting.com/LunaPixel)
+[Hosting a Server](https://github.com/LunaPixelStudios/Medieval-MC/wiki/Bisect-Hosting)
 
 [Pre Generate your World](https://www.youtube.com/watch?v=UkkIpZSUnr4)
 
