@@ -1,1 +1,1 @@
-[![](https://www.curseforge.com/minecraft/modpacks/medieval-mc-fabric)](https://www.bisecthosting.com/LunaPixel)
+[![](https://cdn.discordapp.com/attachments/1031970397152886806/1072693551835664434/Bisect_Hosting_Luna_Pixel.png)](https://www.bisecthosting.com/LunaPixel)
