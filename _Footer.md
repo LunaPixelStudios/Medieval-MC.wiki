@@ -1,1 +1,1 @@
-[![](https://cdn.discordapp.com/attachments/1031970397152886806/1072690856089354330/Bisect_Hosting_Luna_Pixel.png)](https://www.bisecthosting.com/LunaPixel)
+[![](https://cdn.discordapp.com/attachments/1031970397152886806/1072691268947279893/BisectSponsorB.png)](https://www.bisecthosting.com/LunaPixel)
