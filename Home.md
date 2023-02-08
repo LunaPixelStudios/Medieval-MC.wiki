@@ -1,4 +1,4 @@
-[Performance Guide](https://github.com/LunaPixelStudios/Better-MC/wiki/Performance-Guide)
+[Performance Guide](https://github.com/LunaPixelStudios/Medieval-MC/wiki/Performance-Guide)
 
 
 ### General
