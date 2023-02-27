@@ -2,10 +2,18 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### **RAM Allocation**
+### **RAM Allocation and Java Installation**
 **This should fix most of your Performance Issues**
 
-(If you already know how much RAM your PC has, you can skip 1-3)
+There are quite a few Java distributions, none of which are better that [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/). We recommend uninstalling any OTHER versions of java that you have installed, and installing a Temurin build. Different versions of MC require a different version of Java:
+- 1.16.5 requires Java 11 (or Java 8 as a fallback)
+- 1.18.2+ requires Java 18 (or Java 17 as a fallback)
+
+Note: When installing temurin, PLEASE MAKE SURE that you select Add to PATH, otherwise you WILL NEED to mess with system path variables. This depends on your OS, and if this is the case please look up a guide on how to change java versions in your path
+
+We also recommend increasing the amount of RAM Minecraft has. Minecraft is a very memory hungry application, and mods make it even more so.
+
+**(If you already know how much RAM your PC has, you can skip 1-3)**
 
 1) Open Task Manager (Ctrl + Shift + Escape)
 2) Go to the Performance tab at the top
@@ -67,9 +75,9 @@ Disabling Hardware-accelerated GPU scheduling reduces latency and stuttering and
 **Better Minecraft Plus requires 8 GB or there will be, at best, minor lag.**
 
 Some additional things you can do to increase FPS, but can cause unwanted side effects. These should be last resort:
-1) This will only work on Forge versions. 
+1) Remove the Dynamic Lights mod. If you are playing Fabric, this mod may be called LambDynamicLights. On Forge, it may be called Dynamic Lights Reforged.
+2) Remove the Simple Discord Rich Presence mod (goes by several names). You can also remove the Bisect Hosting Menu mod. Removing these mods are very unlikely to improve your FPS but, as I said, these are last resort options.
+3) Removing Illuminations can increase your FPS considerably.
+4) Fabric only - Removing Nicer Skies and Sound Physics Remastered can slightly increase FPS.
+4) This will only work on Forge versions. 
 Press escape ingame, click Mods, search Forge, click forge-client, and enable Force Threaded Chunk Rendering. This can result in worse FPS or much higher FPS, so it's best to check your FPS before and after.
-2) Remove the Dynamic Lights mod. If you are playing Fabric, this mod may be called LambDynamicLights. On Forge, it may be called Dynamic Lights Reforged.
-3) Remove Oculus if you aren't using shaders. If you are playing Fabric, the mod is called Iris.
-4) Remove the Simple Discord Rich Presence mod (goes by several names). You can also remove the Bisect Hosting Menu mod. Removing these mods are very unlikely to improve your FPS but, as I said, these are last resort options.
-5) Removing Illuminations and/or Effective can increase your FPS considerably.
