@@ -5,7 +5,7 @@
 ### **RAM Allocation and Java Installation**
 **This should fix most of your Performance Issues**
 
-There are quite a few Java distributions, none of which are better that [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/). We recommend uninstalling any OTHER versions of java that you have installed, and installing a Temurin build. Different versions of MC require a different version of Java:
+There are quite a few Java distributions, none of which are better than [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/). We recommend uninstalling any OTHER versions of java that you have installed, and installing a Temurin build. Different versions of MC require a different version of Java:
 - 1.16.5 requires Java 11 (or Java 8 as a fallback)
 - 1.18.2+ requires Java 18 (or Java 17 as a fallback)
 
