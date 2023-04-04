@@ -55,6 +55,7 @@ There's a few settings you can change that should overall not affect the modpack
 - **Simulation Distance**: _Always recommended to push down to the lowest value_. This reduces the overall chunks around you that tick (update for things like crop growth, redstone, mobs, etc), but its still large enough that you probably won't notice it. If you do notice some things stop working, first try and see if you can force-load those chunks before reverting.
 - **Particles to Decreased**: Fairly straightforward. Decreased will NOT remove any particles, it will simply reduce the amount rendered. This can often improve performance heavily, especially in areas with a lot of particle effects.
 - **Entity Distance**: The default at 100% renders entities up to 10 chunks away. Most players don't often need to see mobs from so far away, so _you can safely turn this down to either 75% or even 50%_.
+- **Performance - Increase chunk update threads to 3-4**: This can massively help improve chunk generation times especially when moving fast. Your world should no longer freeze up when trying to generate chunks while you are flying really fast, for example.
 
 **Close Programs**
 
@@ -80,5 +81,5 @@ Some additional things you can do to increase FPS, but can cause unwanted side e
 3) Removing Illuminations can increase your FPS considerably.
 4) Removing Dynamic Surroundings, Ambient Sounds 5, and Presence Footsteps will remove a lot of the ambience from gameplay, but may increase FPS substantially.
 5) Fabric only - Removing Nicer Skies and Sound Physics Remastered can slightly increase FPS.
-6) This will only work on Forge versions. 
+6) This will only work on Forge versions.
 Press escape ingame, click Mods, search Forge, click forge-client, and enable Force Threaded Chunk Rendering. This can result in worse FPS or much higher FPS, so it's best to check your FPS before and after.
