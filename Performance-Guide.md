@@ -9,6 +9,8 @@ There are quite a few Java distributions, none of which are better than [Eclipse
 - 1.16.5 requires [Java 11](https://adoptium.net/temurin/releases/?version=11) (or [Java 8](https://adoptium.net/temurin/releases/?version=8) as a fallback)
 - 1.18.2 and 1.19.2 require [Java 18](https://adoptium.net/temurin/releases/?version=18) (or [Java 17](https://adoptium.net/temurin/releases/?version=17) as a fallback)
 
+Simply install and run the 64bit .msi file. Do not install the zip.
+
 Note: When installing Temurin, PLEASE MAKE SURE that you select Add to PATH, otherwise you WILL NEED to mess with system path variables. This depends on your OS, and if this is the case please look up a guide on how to change java versions in your path.
 
 For your launcher to actually use the newly installed Java version, you will have to set the path within the launcher. 
