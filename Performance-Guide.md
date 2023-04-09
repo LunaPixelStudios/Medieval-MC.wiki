@@ -6,10 +6,15 @@
 **This should fix most of your Performance Issues**
 
 There are quite a few Java distributions, none of which are better than [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/). We recommend uninstalling any OTHER versions of java that you have installed, and installing a Temurin build. Different versions of MC require a different version of Java:
-- 1.16.5 requires Java 11 (or Java 8 as a fallback)
-- 1.18.2+ requires Java 18 (or Java 17 as a fallback)
+- 1.16.5 requires [Java 11](https://adoptium.net/temurin/releases/?version=11) (or [Java 8](https://adoptium.net/temurin/releases/?version=8) as a fallback)
+- 1.18.2 and 1.19.2 require [Java 18](https://adoptium.net/temurin/releases/?version=18) (or [Java 17](https://adoptium.net/temurin/releases/?version=17) as a fallback)
 
-Note: When installing temurin, PLEASE MAKE SURE that you select Add to PATH, otherwise you WILL NEED to mess with system path variables. This depends on your OS, and if this is the case please look up a guide on how to change java versions in your path
+Note: When installing Temurin, PLEASE MAKE SURE that you select Add to PATH, otherwise you WILL NEED to mess with system path variables. This depends on your OS, and if this is the case please look up a guide on how to change java versions in your path.
+
+For your launcher to actually use the newly installed Java version, you will have to set the path within the launcher. 
+On ATLauncher: Go to Settings, Java/Minecraft at the top, uncheck "Use Java Provided by Minecraft", select "Browse" next to Java Path, navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "java.exe" or "javaw.exe". If one does not work, try the other.
+
+On Curseforge: Go to Settings, Minecraft, click Select under "Java version used for Installing Forge modloader", navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "java.exe" or "javaw.exe". If one does not work, try the other.
 
 We also recommend increasing the amount of RAM Minecraft has. Minecraft is a very memory hungry application, and mods make it even more so.
 
@@ -25,18 +30,25 @@ If you have 8GB, allocate between 5000MB and 5500MB of RAM to Minecraft.**
 To allocate ram on CurseForge, use this tutorial: https://www.youtube.com/watch?v=P3hd9MKWvXw&t=130s
 For other launchers, a Google/YouTube search should help, or you can ask here.
 
-_IF you want to allocate more than 8000MB then we recommend not allocating more than 12000MB_
+_IF you want to allocate more than 8000MB then we recommend not allocating more than 12000MB. Do not allocate more than 8GB unless your game is actively reaching 8GB of usage._
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### **Launchers**
-We don't recommend the use of CurseForge launcher. This is due to the fact that historically, many users have had trouble with CurseForge incorrectly installing the modpack, causing bugs and unintended behaviour, and breaking not only the modpacks but the launcher itself (if you want to see evidence of this, please take a look at the announcements channel in LPS discord). CurseForge also bundles itself with Overwolf, a bloatware program that uses up a lot of performance on your PC, which can inadvertently affect Minecraft's performance as well.
+We don't recommend the use of CurseForge launcher. This is due to the fact that historically, many users have had trouble with CurseForge incorrectly installing the modpack, causing bugs and unintended behaviour, and breaking not only the modpacks but the launcher itself. CurseForge also bundles itself with Overwolf, a bloatware program that uses up a lot of performance on your PC, which can inadvertently affect Minecraft's performance as well.
 
 To remedy this, we recommend users switch to either ATLauncher GDLauncher. Both launchers have proven to be more reliable, with ATLauncher being the most reliable launcher. Both have significantly better reliability and overall better performance when running our modpacks.
 
 You can download ATLauncher from here: https://atlauncher.com/downloads 
-
-You can download GDLauncher from here: https://gdlauncher.com/en/download/
+To install on ATLauncher, follow these steps:
+1. Go to https://atlauncher.com/download
+2. Install and run the setup, then open the program.
+3. Login to your Microsoft account that owns the Java Edition of Minecraft from the Accounts tab on the right. This process is 100% safe, as it goes directly through Microsoft. ATLauncher does not see your account credentials. 
+4. Go to the Packs tab on the right, then click "Curseforge" on the left.
+5. Search the modpack you wish to download.
+6. Click "New Instance". Click "Ok" on the opted out mods warning, then click "Open All" on the manual download screen. 
+7. Let the mods download, ATLauncher will grab them from your Downloads folder and automatically add them to the modpack.
+8. Go to the Instances tab, and click "Play" on the modpack you downloaded. If you ever see an "Update" button on the instance, click it. 
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -80,6 +92,6 @@ Some additional things you can do to increase FPS, but can cause unwanted side e
 2) Remove the Simple Discord Rich Presence mod (goes by several names). You can also remove the Bisect Hosting Menu mod. Removing these mods are very unlikely to improve your FPS but, as I said, these are last resort options.
 3) Removing Illuminations can increase your FPS considerably.
 4) Removing Dynamic Surroundings, Ambient Sounds 5, and Presence Footsteps will remove a lot of the ambience from gameplay, but may increase FPS substantially.
-5) Fabric only - Removing Nicer Skies and Sound Physics Remastered can slightly increase FPS.
-6) This will only work on Forge versions.
-Press escape ingame, click Mods, search Forge, click forge-client, and enable Force Threaded Chunk Rendering. This can result in worse FPS or much higher FPS, so it's best to check your FPS before and after.
+5) Fabric only - Removing Nicer Skies and Sound Physics Remastered can slightly increase FPS. You can also remove Chunk Fade In.
+6) Fabric only - If you don't like fog, and like having fullbright, add the latest version of [Methane](https://modrinth.com/mod/methane/versions?l=fabric&g=1.19.2) to your Mods folder. Make sure to remove the Starlight mod if you add Methane.
+7) Forge only - Press escape ingame, click Mods, search Forge, click forge-client, and enable Force Threaded Chunk Rendering. This can result in worse FPS or much higher FPS, so it's best to check your FPS before and after.
