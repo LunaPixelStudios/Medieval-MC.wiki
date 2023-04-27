@@ -57,9 +57,21 @@ To install on ATLauncher, follow these steps:
 
 ### **EXTRA**
 
+Open Video Settings and enable "Always Defer Chunk Updates", if the option is available. This may cause slight instability and is currently untested but should improve chunk loading speeds. 
+
+Forge only: 
+1. Visit [ModernFix's mod page](https://www.curseforge.com/minecraft/mc-mods/modernfix/files).
+2. Install the newest version of ModernFix that is available for the Minecraft version you are playing.
+3. Right click the modpack, or click the three dots. Then, click `Open Folder`.
+4. Add the new version of ModernFix to the `mods` folder, and delete the old version that was already installed.
+5. Go back, and go into the `config` folder.
+6. Open the `modernfix-mixins.properties` file with Notepad or any other text editing software. On a new line, add `mixin.perf.dynamic_resources=true`. This will decrease RAM usage substantially but may cause some minor issues with blocks having invalid textures.
+7. On another new line, you can also add `mixin.perf.deduplicate_location=true` for slightly longer loading times but less RAM usage.
+8. Save and close, and restart your game if you had it open.
+
 **If you are still experiencing lag**
 
-Press F3, in game in a world, on your keyboard and check the percentage next to "Memory:". If it shows your game is using most of the RAM you've allocated, feel free to allocate more (With a max or 12GB Allocated). Try not adding too much, as Minecraft can sometimes perform worse with too much ram. Also, make sure you leave 2-3 GB for Windows to run - otherwise your game performance will decrease.
+Press F3, in game in a world, on your keyboard and check the percentage next to "Memory:". If it shows your game is using most of the RAM you've allocated, feel free to allocate more (With a max of 12GB Allocated). Try not adding too much, as Minecraft can sometimes perform worse with too much RAM. Also, make sure you leave 2-3 GB for Windows to run - otherwise your game performance will decrease.
 
 **Tweak some video settings**
 
@@ -74,10 +86,6 @@ There's a few settings you can change that should overall not affect the modpack
 **Close Programs**
 
 If your Memory is at high usage and Discord, Google, Overwolf, Curseforge, or other programs which are using lots of memory are open, close them via task manager (Press CTRL + Shift + Escape.) Just be sure not to close anything essential for your computer to run. 
-
-**Extra 1.16.5 Modpacks Performance Guide**
-
-If you are playing a 1.16.5 Modpack, you can uninstall Java 8 and install Java 11 from here https://adoptium.net/temurin/releases/?version=11. Install & run the .ms1 file if you are on Windows. Adoptium releases of Java are much more optimized and have no known memory leaks. The same applies for 1.18.2 and 1.19.2, except you will need Java 18 instead.
 
 **Other**
 
