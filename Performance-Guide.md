@@ -65,7 +65,7 @@ Forge only:
 3. Right click the modpack, or click the three dots. Then, click `Open Folder`.
 4. Add the new version of ModernFix to the `mods` folder, and delete the old version that was already installed.
 5. Go back, and go into the `config` folder.
-6. Open the `modernfix-mixins.properties` file with Notepad or any other text editing software. On a new line, add `mixin.perf.dynamic_resources=true`. This will decrease RAM usage substantially but may cause some minor issues with blocks having invalid textures.
+6. Open the `modernfix-mixins.properties` file with Notepad or any other text editing software. On a new line, add `mixin.perf.dynamic_resources=true`. This will decrease RAM usage substantially but may cause some minor visual issues with modded blocks. If this happens, please report it [here](https://github.com/embeddedt/ModernFix/issues)!
 7. On another new line, you can also add `mixin.perf.deduplicate_location=true` for slightly longer loading times but less RAM usage.
 8. Save and close, and restart your game if you had it open.
 
