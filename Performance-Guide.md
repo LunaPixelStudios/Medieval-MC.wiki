@@ -95,8 +95,6 @@ Disabling Hardware-accelerated GPU scheduling reduces latency and stuttering and
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Better Minecraft Plus requires 8 GB or there will be, at best, minor lag.**
-
 Some additional things you can do to increase FPS, but can cause unwanted side effects. These should be last resort:
 1) Remove the Dynamic Lights mod. If you are playing Fabric, this is called LambDynamicLights. On Forge, it is called Magnesium & Rubidium Dynamic Lights.
 2) Remove the Simple Discord Rich Presence mod (goes by several names). You can also remove the Bisect Hosting Menu mod. Removing these mods are very unlikely to improve your FPS but, as I said, these are last resort options.
