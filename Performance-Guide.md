@@ -2,41 +2,41 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### **RAM Allocation and Java Installation**
+### RAM Allocation and Java Installation
 **This should fix most of your Performance Issues**
 
 There are quite a few Java distributions, none of which are better than [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/). We recommend uninstalling any OTHER versions of java that you have installed, and installing a Temurin build. Different versions of MC require a different version of Java:
 - 1.16.5 requires [Java 11](https://adoptium.net/temurin/releases/?version=11) (or [Java 8](https://adoptium.net/temurin/releases/?version=8) as a fallback)
 - 1.18.2 and 1.19.2 require [Java 18](https://adoptium.net/temurin/releases/?version=18) (or [Java 17](https://adoptium.net/temurin/releases/?version=17) as a fallback)
 
-Simply install and run the 64bit .msi file. Do not install the zip.
+Simply install and run the 64bit .msi file. Do **not** install the zip.
 
 Note: When installing Temurin, PLEASE MAKE SURE that you select Add to PATH, otherwise you WILL NEED to mess with system path variables. This depends on your OS, and if this is the case please look up a guide on how to change java versions in your path.
 
 For your launcher to actually use the newly installed Java version, you will have to set the path within the launcher. 
-On ATLauncher: Go to Settings, Java/Minecraft at the top, uncheck "Use Java Provided by Minecraft", select "Browse" next to Java Path, navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "java.exe" or "javaw.exe". If one does not work, try the other.
+On ATLauncher: Go to Settings, Java/Minecraft at the top, uncheck "Use Java Provided by Minecraft", select "Browse" next to Java Path, navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "javaw.exe", **not** "java.exe".
 
-On Curseforge: Go to Settings, Minecraft, click Select under "Java version used for Installing Forge modloader", navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "java.exe" or "javaw.exe". If one does not work, try the other.
+On Curseforge: Go to Settings, Minecraft, click Select under "Java version used for Installing Forge modloader", navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "javaw.exe", **not** "java.exe"
 
 We also recommend increasing the amount of RAM Minecraft has. Minecraft is a very memory hungry application, and mods make it even more so.
 
-**(If you already know how much RAM your PC has, you can skip 1-3)**
+**Find how much ram you have (skip if you know)**
 
 1) Open Task Manager (Ctrl + Shift + Escape)
 2) Go to the Performance tab at the top
 3) Find the number under Memory (For example 5.8/7.9GB means your device has 8GB. 7.4/15.9GB means you have 16GB)
 
-**If you have 12GB or more, allocate 8000MB of RAM to Minecraft.
-If you have 8GB, allocate between 5000MB and 5500MB of RAM to Minecraft.**
+**If you have 12GB or more, allocate 8000MB of RAM to Minecraft.** <br>
+**If you have 8GB, allocate between 5000MB and 5500MB of RAM to Minecraft.**
 
 To allocate ram on CurseForge, use this tutorial: https://www.youtube.com/watch?v=P3hd9MKWvXw&t=130s
-For other launchers, a Google/YouTube search should help, or you can ask here.
+For other launchers, a Google/YouTube search should help, or you can ask in our Discord.
 
-_IF you want to allocate more than 8000MB then we recommend not allocating more than 12000MB. Do not allocate more than 8GB unless your game is actively reaching 8GB of usage._
+_IF you want to allocate more than 8000MB then we recommend not allocating more than 12000MB. Do not allocate more than 8GB unless your game is actively reaching 8GB of usage. This is because Minecraft will actually perform worse on TOO much ram. Additionally, always leave at least 3-4 GB of ram for your computer to use, otherwise your entire PC, including Minecraft, can run worse._
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### **Launchers**
+### Launchers
 We don't recommend the use of CurseForge launcher. This is due to the fact that historically, many users have had trouble with CurseForge incorrectly installing the modpack, causing bugs and unintended behaviour, and breaking not only the modpacks but the launcher itself. CurseForge also bundles itself with Overwolf, a bloatware program that uses up a lot of performance on your PC, which can inadvertently affect Minecraft's performance as well.
 
 To remedy this, we recommend users switch to either ATLauncher GDLauncher. Both launchers have proven to be more reliable, with ATLauncher being the most reliable launcher. Both have significantly better reliability and overall better performance when running our modpacks.
@@ -50,16 +50,27 @@ To install on ATLauncher, follow these steps:
 5. Search the modpack you wish to download.
 6. Click "New Instance". Click "Ok" on the opted out mods warning, then click "Open All" on the manual download screen. 
 7. Let the mods download, ATLauncher will grab them from your Downloads folder and automatically add them to the modpack.
-8. Go to the Instances tab, and click "Play" on the modpack you downloaded. If you ever see an "Update" button on the instance, click it. 
+8. Go to the Instances tab, and click "Play" on the modpack you downloaded. If you ever see an "Update" button on the instance, **click it**.
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### **EXTRA**
+### EXTRA
 
-Open Video Settings and enable "Always Defer Chunk Updates", if the option is available. This may cause slight instability and is currently untested but should improve chunk loading speeds. 
+#### Video Settings
 
-Forge only: 
+There's a few settings you can change that should overall not affect the modpack in any way, while also improving FPS.
+
+- **Render Distance**: _Bump this down to 8 or even lower if you need to_. Do note this will reduce the overall amount of blocks and entities you can see, so try to experiment with it and find a tradeoff.
+- **Simulation Distance**: _Always recommended to push down to the lowest value_. This reduces the overall chunks around you that tick (update for things like crop growth, redstone, mobs, etc), but its still large enough that you probably won't notice it. If you do notice some things stop working, first try and see if you can force-load those chunks before reverting.
+- **Particles to Decreased**: Fairly straightforward. Decreased will NOT remove any particles, it will simply reduce the amount rendered. This can often improve performance heavily, especially in areas with a lot of particle effects.
+- **Entity Distance**: The default at 100% renders entities up to 10 chunks away. Most players don't often need to see mobs from so far away, so _you can safely turn this down to either 75% or even 50%_.
+- **Performance - Increase chunk update threads to 3-4**: This can massively help improve chunk generation times especially when moving fast. Your world should no longer freeze up when trying to generate chunks while you are flying really fast, for example.
+- **Always defer chunk updates**: This option may cause slight instability and has not been tested but in theory it will improve chunk loading speeds.
+
+#### Extra Mods
+
+**Forge only:**
 1. Visit [ModernFix's mod page](https://www.curseforge.com/minecraft/mc-mods/modernfix/files).
 2. Install the newest version of ModernFix that is available for the Minecraft version you are playing.
 3. Right click the modpack, or click the three dots. Then, click `Open Folder`.
@@ -69,31 +80,24 @@ Forge only:
 7. On another new line, you can also add `mixin.perf.deduplicate_location=true` for slightly longer loading times but less RAM usage.
 8. Save and close, and restart your game if you had it open.
 
-**If you are still experiencing lag**
+**Fabric only:**
+1. Install https://nightly.link/embeddedt/ModernFix/workflows/gradle/1.19.2/Package.zip.
+2. Navigate to your modpack files. If you are on Curseforge, you can right click the modpack or click the 3 dots, then click "Open Folder". On other launchers, there is likely an "Open Folder" button next to the modpack installation.
+3. Drag the jar file that has `fabric` in its name into the mods folder.
+5. Go back, and go into the `config` folder.
+6. Open the `modernfix-mixins.properties` file with Notepad or any other text editing software. On a new line, add `mixin.perf.dynamic_resources=true`. This will decrease RAM usage substantially but may cause some minor visual issues with modded blocks. If this happens, please report it [here](https://github.com/embeddedt/ModernFix/issues)!
+7. On another new line, you can also add `mixin.perf.deduplicate_location=true` for slightly longer loading times but less RAM usage.
+8. Save and close, and restart your game if you had it open.
 
-Press F3, in game in a world, on your keyboard and check the percentage next to "Memory:". If it shows your game is using most of the RAM you've allocated, feel free to allocate more (With a max of 12GB Allocated). Try not adding too much, as Minecraft can sometimes perform worse with too much RAM. Also, make sure you leave 2-3 GB for Windows to run - otherwise your game performance will decrease.
+#### Task Manager
 
-**Tweak some video settings**
+- If your memory is at high usage, try closing apps that are consuming the most memory (do **not** close "OpenJDK Platform Binary", this is Minecraft!). Take care not to close anything essential for your computer to run.
+- You can set your Minecraft process to high priority, making Windows prioritize it more, which can result in minor FPS improvements. A tutorial can be found here https://www.youtube.com/watch?v=j1Rtd8JiClA 
+- 
 
-There's a few settings you can change that should overall not affect the modpack in any way, while also improving FPS.
+Enabling hardware-accelerated GPU scheduling reduces latency and stuttering and increases FPS across all games. This is on by default for modern GPUs. If you want to enable it, or check if it is enabled, find a tutorial [here](https://www.technewstoday.com/hardware-accelerated-gpu-scheduling-on-or-off/).
 
-- **Render Distance**: _Bump this down to 8 or even lower if you need to_. Do note this will reduce the overall amount of blocks and entities you can see, so try to experiment with it and find a tradeoff.
-- **Simulation Distance**: _Always recommended to push down to the lowest value_. This reduces the overall chunks around you that tick (update for things like crop growth, redstone, mobs, etc), but its still large enough that you probably won't notice it. If you do notice some things stop working, first try and see if you can force-load those chunks before reverting.
-- **Particles to Decreased**: Fairly straightforward. Decreased will NOT remove any particles, it will simply reduce the amount rendered. This can often improve performance heavily, especially in areas with a lot of particle effects.
-- **Entity Distance**: The default at 100% renders entities up to 10 chunks away. Most players don't often need to see mobs from so far away, so _you can safely turn this down to either 75% or even 50%_.
-- **Performance - Increase chunk update threads to 3-4**: This can massively help improve chunk generation times especially when moving fast. Your world should no longer freeze up when trying to generate chunks while you are flying really fast, for example.
-
-**Close Programs**
-
-If your Memory is at high usage and Discord, Google, Overwolf, Curseforge, or other programs which are using lots of memory are open, close them via task manager (Press CTRL + Shift + Escape.) Just be sure not to close anything essential for your computer to run. 
-
-**Other**
-
-Setting Minecraft to high priority can result in minor FPS improvements. A tutorial can be found here https://www.youtube.com/watch?v=j1Rtd8JiClA 
-
-Disabling Hardware-accelerated GPU scheduling reduces latency and stuttering and increases FPS across all games. To do this, press the Windows button and search Graphics Settings. On Windows 10, simply turn the switch off. Windows 11 requires a few extra steps - click the blue text.
-
----------------------------------------------------------------------------------------------------------------------------------------------------------
+#### Removing Mods (LAST RESORT)
 
 Some additional things you can do to increase FPS, but can cause unwanted side effects. These should be last resort:
 1) Remove the Dynamic Lights mod. If you are playing Fabric, this is called LambDynamicLights. On Forge, it is called Magnesium & Rubidium Dynamic Lights.
