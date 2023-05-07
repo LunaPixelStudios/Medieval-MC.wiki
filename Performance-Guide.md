@@ -81,7 +81,7 @@ There's a few settings you can change that should overall not affect the modpack
 8. Save and close, and restart your game if you had it open.
 
 **Fabric only:**
-1. Install https://nightly.link/embeddedt/ModernFix/workflows/gradle/1.19.2/Package.zip.
+1. Install https://modrinth.com/mod/modernfix/versions?g=1.19.2&l=fabric.
 2. Navigate to your modpack files. If you are on Curseforge, you can right click the modpack or click the 3 dots, then click "Open Folder". On other launchers, there is likely an "Open Folder" button next to the modpack installation.
 3. Drag the jar file that has `fabric` in its name into the mods folder.
 5. Go back, and go into the `config` folder.
