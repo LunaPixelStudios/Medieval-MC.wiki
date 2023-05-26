@@ -103,7 +103,8 @@ Some additional things you can do to increase FPS, but can cause unwanted side e
 1) Remove the Dynamic Lights mod. If you are playing Fabric, this is called LambDynamicLights. On Forge, it is called Magnesium & Rubidium Dynamic Lights.
 2) Remove the Simple Discord Rich Presence mod (goes by several names). You can also remove the Bisect Hosting Menu mod. Removing these mods are very unlikely to improve your FPS but, as I said, these are last resort options.
 3) Removing Illuminations can increase your FPS considerably.
-4) Removing Dynamic Surroundings, Ambient Sounds 5, and Presence Footsteps will remove a lot of the ambience from gameplay, but may increase FPS substantially.
+4) Removing Dynamic Surroundings, Ambient Sounds 5, Presence Footsteps, and Ambient Environment will remove a lot of the ambience from gameplay, but may increase FPS substantially.
 5) Fabric only - Removing Nicer Skies and Sound Physics Remastered can slightly increase FPS. You can also remove Chunk Fade In.
 6) Fabric only - If you don't like fog, and like having fullbright, add the latest version of [Methane](https://modrinth.com/mod/methane/versions?l=fabric&g=1.19.2) to your Mods folder. Make sure to remove the Starlight mod if you add Methane.
 7) Forge only - Press escape ingame, click Mods, search Forge, click forge-client, and enable Force Threaded Chunk Rendering. This can result in worse FPS or much higher FPS, so it's best to check your FPS before and after.
+8) Open the modpack files, go to the config folder, and find the BetterEnd config. Disable the sulfurWaterColor option. This may decrease CPU usage.
