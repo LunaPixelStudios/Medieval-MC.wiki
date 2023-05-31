@@ -12,7 +12,7 @@ There are quite a few Java distributions, none of which are better than [Eclipse
 If you'd like even better performance on 1.16.5, add these Java arguments to the "Java Parameters" section of ATLauncher, and set your Java path to Java 18, instead of 8: https://github.com/embeddedt/ModernFix/wiki/1.16---required-arguments-for-Java-17
 Note that using Java 18 on 1.16.5 may cause issues, but it should work fine.
 
-Simply install and run the 64bit .msi file. Do **not** install the zip.
+When installing Java, simply install and run the 64bit .msi file. Do **not** install the zip.
 
 Note: When installing Temurin, PLEASE MAKE SURE that you select Add to PATH, otherwise you WILL NEED to mess with system path variables. This depends on your OS, and if this is the case please look up a guide on how to change java versions in your path.
 
