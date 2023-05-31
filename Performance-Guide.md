@@ -9,14 +9,16 @@ There are quite a few Java distributions, none of which are better than [Eclipse
 - 1.16.5 requires [Java 11](https://adoptium.net/temurin/releases/?version=11) (or [Java 8](https://adoptium.net/temurin/releases/?version=8) as a fallback)
 - 1.18.2 and 1.19.2 require [Java 18](https://adoptium.net/temurin/releases/?version=18) (or [Java 17](https://adoptium.net/temurin/releases/?version=17) as a fallback)
 
+If you'd like even better performance on 1.16.5, add these Java arguments to the "Java Parameters" section of ATLauncher, and set your Java path to Java 18, instead of 8: https://github.com/embeddedt/ModernFix/wiki/1.16---required-arguments-for-Java-17
+Note that using Java 18 on 1.16.5 may cause issues, but it should work fine.
+
 Simply install and run the 64bit .msi file. Do **not** install the zip.
 
 Note: When installing Temurin, PLEASE MAKE SURE that you select Add to PATH, otherwise you WILL NEED to mess with system path variables. This depends on your OS, and if this is the case please look up a guide on how to change java versions in your path.
 
-For your launcher to actually use the newly installed Java version, you will have to set the path within the launcher. 
-On ATLauncher: Go to Settings, Java/Minecraft at the top, uncheck "Use Java Provided by Minecraft", select "Browse" next to Java Path, navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "javaw.exe", **not** "java.exe". If you do not see either of these in any of the folders, just make the Browse window say "Look in jdk-xx.x.x.x.xxx-hotspot" at the top, with the x's representing numbers. An example can be seen [here](https://cdn.discordapp.com/attachments/790272038047711242/1111524122376286248/image.png).
+For your launcher to actually use the newly installed Java version, you will have to set the path within the launcher. This does not work on Curseforge Launcher.
 
-On Curseforge: Go to Settings, Minecraft, click Select under "Java version used for Installing Forge modloader", navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "javaw.exe", **not** "java.exe"
+On ATLauncher: Go to Settings, Java/Minecraft at the top, uncheck "Use Java Provided by Minecraft", select "Browse" next to Java Path, navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "javaw.exe", **not** "java.exe". If you do not see either of these in any of the folders, just make the Browse window say "Look in jdk-xx.x.x.x.xxx-hotspot" at the top, with the x's representing numbers. An example can be seen [here](https://cdn.discordapp.com/attachments/790272038047711242/1111524122376286248/image.png).
 
 We also recommend increasing the amount of RAM Minecraft has. Minecraft is a very memory hungry application, and mods make it even more so.
 
