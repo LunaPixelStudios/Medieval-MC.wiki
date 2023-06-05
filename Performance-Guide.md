@@ -2,25 +2,10 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### RAM Allocation and Java Installation
+### RAM Allocation
 **This should fix most of your Performance Issues**
 
-There are quite a few Java distributions, none of which are better than [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/). We recommend uninstalling any OTHER versions of java that you have installed, and installing a Temurin build. Different versions of MC require a different version of Java:
-- 1.16.5 requires [Java 11](https://adoptium.net/temurin/releases/?version=11) (or [Java 8](https://adoptium.net/temurin/releases/?version=8) as a fallback)
-- 1.18.2 and 1.19.2 require [Java 18](https://adoptium.net/temurin/releases/?version=18) (or [Java 17](https://adoptium.net/temurin/releases/?version=17) as a fallback)
-
-If you'd like even better performance on 1.16.5, add these Java arguments to the "Java Parameters" section of ATLauncher, and set your Java path to Java 18, instead of 8: https://github.com/embeddedt/ModernFix/wiki/1.16---required-arguments-for-Java-17
-Note that using Java 18 on 1.16.5 may cause issues, but it should work fine.
-
-When installing Java, simply install and run the 64bit .msi file. Do **not** install the zip.
-
-Note: When installing Temurin, PLEASE MAKE SURE that you select Add to PATH, otherwise you WILL NEED to mess with system path variables. This depends on your OS, and if this is the case please look up a guide on how to change java versions in your path.
-
-For your launcher to actually use the newly installed Java version, you will have to set the path within the launcher. This does not work on Curseforge Launcher.
-
-On ATLauncher: Go to Settings, Java/Minecraft at the top, uncheck "Use Java Provided by Minecraft", select "Browse" next to Java Path, navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "javaw.exe", **not** "java.exe". If you do not see either of these in any of the folders, just make the Browse window say "Look in jdk-xx.x.x.x.xxx-hotspot" at the top, with the x's representing numbers. An example can be seen [here](https://cdn.discordapp.com/attachments/790272038047711242/1111524122376286248/image.png).
-
-We also recommend increasing the amount of RAM Minecraft has. Minecraft is a very memory hungry application, and mods make it even more so.
+We recommend increasing the amount of RAM Minecraft has. Minecraft is a very memory hungry application, and mods make it even more so.
 
 **Find how much ram you have (skip if you know)**
 
@@ -38,10 +23,29 @@ _IF you want to allocate more than 8000MB then we recommend not allocating more 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+### Java Installation - Further Improve Performance [OPTIONAL]
+
+There are quite a few Java distributions, none of which are better than [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/). We recommend uninstalling any OTHER versions of java that you have installed, and installing a Temurin build. Different versions of MC require a different version of Java:
+- 1.16.5 requires [Java 11](https://adoptium.net/temurin/releases/?version=11) (or [Java 8](https://adoptium.net/temurin/releases/?version=8) as a fallback)
+- 1.18.2 and 1.19.2 require [Java 18](https://adoptium.net/temurin/releases/?version=18) (or [Java 17](https://adoptium.net/temurin/releases/?version=17) as a fallback)
+
+If you'd like even better performance on 1.16.5, add these Java arguments to the "Java Parameters" section of ATLauncher, and set your Java path to Java 18, instead of 8: https://github.com/embeddedt/ModernFix/wiki/1.16---required-arguments-for-Java-17
+Note that using Java 18 on 1.16.5 may cause issues, but it should work fine.
+
+When installing Java, simply install and run the 64bit .msi file. Do **not** install the zip.
+
+Note: When installing Temurin, PLEASE MAKE SURE that you select Add to PATH, otherwise you WILL NEED to mess with system path variables. This depends on your OS, and if this is the case please look up a guide on how to change java versions in your path.
+
+For your launcher to actually use the newly installed Java version, you will have to set the path within the launcher. This does not work on Curseforge Launcher.
+
+On ATLauncher: Go to Settings, Java/Minecraft at the top, uncheck "Use Java Provided by Minecraft", select "Browse" next to Java Path, navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "javaw.exe", **not** "java.exe". If you do not see either of these in any of the folders, just make the Browse window say "Look in jdk-xx.x.x.x.xxx-hotspot" at the top, with the x's representing numbers. An example can be seen [here](https://cdn.discordapp.com/attachments/790272038047711242/1111524122376286248/image.png).
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ### Launchers
 We don't recommend the use of CurseForge launcher. This is due to the fact that historically, many users have had trouble with CurseForge incorrectly installing the modpack, causing bugs and unintended behaviour, and breaking not only the modpacks but the launcher itself. CurseForge also bundles itself with Overwolf, a bloatware program that uses up a lot of performance on your PC, which can inadvertently affect Minecraft's performance as well.
 
-To remedy this, we recommend users switch to either ATLauncher GDLauncher. Both launchers have proven to be more reliable, with ATLauncher being the most reliable launcher. Both have significantly better reliability and overall better performance when running our modpacks.
+To remedy this, we recommend users switch to ATLauncher. The launcher have proven to be more reliable.
 
 You can download ATLauncher from here: https://atlauncher.com/downloads 
 To install on ATLauncher, follow these steps:
@@ -83,7 +87,7 @@ There's a few settings you can change that should overall not affect the modpack
 8. Save and close, and restart your game if you had it open.
 
 **Fabric only:**
-1. Install https://modrinth.com/mod/modernfix/versions?g=1.19.2&l=fabric.
+1. Install [ModernFix's mod page](https://modrinth.com/mod/modernfix/versions?g=1.19.2&l=fabric)
 2. Navigate to your modpack files. If you are on Curseforge, you can right click the modpack or click the 3 dots, then click "Open Folder". On other launchers, there is likely an "Open Folder" button next to the modpack installation.
 3. Drag the jar file that has `fabric` in its name into the mods folder.
 5. Go back, and go into the `config` folder.
