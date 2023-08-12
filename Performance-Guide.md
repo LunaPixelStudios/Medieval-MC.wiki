@@ -4,7 +4,7 @@
 
 ### RAM Allocation
 
-**Before allocating more RAM, read [this](https://github.com/LunaPixelStudios/Better-MC/wiki/Dynamic-Resources-Notes)!**
+#### **Before allocating more RAM, read [this](https://github.com/LunaPixelStudios/Better-MC/wiki/Dynamic-Resources-Notes)!**
 
 Find how much RAM your device has (skip if you know)
 
