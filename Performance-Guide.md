@@ -3,11 +3,10 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### RAM Allocation
-**This should fix most of your Performance Issues**
 
-We recommend increasing the amount of RAM Minecraft has. Minecraft is a very memory hungry application, and mods make it even more so.
+**Before allocating more RAM, read [this](https://github.com/LunaPixelStudios/Better-MC/wiki/Dynamic-Resources-Notes)!**
 
-**Find how much ram you have (skip if you know)**
+Find how much RAM your device has (skip if you know)
 
 1) Open Task Manager (Ctrl + Shift + Escape)
 2) Go to the Performance tab at the top
@@ -76,20 +75,10 @@ There's a few settings you can change that should overall not affect the modpack
 
 #### Extra Mods
 
-**Forge only:**
-1. Visit [ModernFix's mod page](https://www.curseforge.com/minecraft/mc-mods/modernfix/files).
+1. Visit [ModernFix's mod page](https://modrinth.com/mod/modernfix).
 2. Install the newest version of ModernFix that is available for the Minecraft version you are playing.
 3. Right click the modpack, or click the three dots. Then, click `Open Folder`.
-4. Add the new version of ModernFix to the `mods` folder, and delete the old version that was already installed.
-5. Go back, and go into the `config` folder.
-6. Open the `modernfix-mixins.properties` file with Notepad or any other text editing software. On a new line, add `mixin.perf.dynamic_resources=true`. This will decrease RAM usage substantially but may cause some minor visual issues with modded blocks. If this happens, please report it [here](https://github.com/embeddedt/ModernFix/issues)!
-7. On another new line, you can also add `mixin.perf.deduplicate_location=true` for slightly longer loading times but less RAM usage.
-8. Save and close, and restart your game if you had it open.
-
-**Fabric only:**
-1. Install [ModernFix's mod page](https://modrinth.com/mod/modernfix/versions?g=1.19.2&l=fabric)
-2. Navigate to your modpack files. If you are on Curseforge, you can right click the modpack or click the 3 dots, then click "Open Folder". On other launchers, there is likely an "Open Folder" button next to the modpack installation.
-3. Drag the jar file that has `fabric` in its name into the mods folder.
+4. Add the new version of ModernFix to the `mods` folder, and, if present, delete the old version that was already installed.
 5. Go back, and go into the `config` folder.
 6. Open the `modernfix-mixins.properties` file with Notepad or any other text editing software. On a new line, add `mixin.perf.dynamic_resources=true`. This will decrease RAM usage substantially but may cause some minor visual issues with modded blocks. If this happens, please report it [here](https://github.com/embeddedt/ModernFix/issues)!
 7. On another new line, you can also add `mixin.perf.deduplicate_location=true` for slightly longer loading times but less RAM usage.
@@ -99,18 +88,15 @@ There's a few settings you can change that should overall not affect the modpack
 
 - If your memory is at high usage, try closing apps that are consuming the most memory (do **not** close "OpenJDK Platform Binary", this is Minecraft!). Take care not to close anything essential for your computer to run.
 - You can set your Minecraft process to high priority, making Windows prioritize it more, which can result in minor FPS improvements. A tutorial can be found here https://www.youtube.com/watch?v=j1Rtd8JiClA 
-- 
-
-Enabling hardware-accelerated GPU scheduling reduces latency and stuttering and increases FPS across all games. This is on by default for modern GPUs. If you want to enable it, or check if it is enabled, find a tutorial [here](https://www.technewstoday.com/hardware-accelerated-gpu-scheduling-on-or-off/).
+- Enabling hardware-accelerated GPU scheduling reduces latency and stuttering and increases FPS across all games. This is on by default for modern GPUs. If you want to enable it, or check if it is enabled, find a tutorial [here](https://www.technewstoday.com/hardware-accelerated-gpu-scheduling-on-or-off/).
 
 #### Removing Mods (LAST RESORT)
 
 Some additional things you can do to increase FPS, but can cause unwanted side effects. These should be last resort:
 1) Remove the Dynamic Lights mod. If you are playing Fabric, this is called LambDynamicLights. On Forge, it is called Magnesium & Rubidium Dynamic Lights.
-2) Remove the Simple Discord Rich Presence mod (goes by several names). You can also remove the Bisect Hosting Menu mod. Removing these mods are very unlikely to improve your FPS but, as I said, these are last resort options.
-3) Removing Illuminations can increase your FPS considerably.
-4) Removing Dynamic Surroundings, Ambient Sounds 5, Presence Footsteps, and Ambient Environment will remove a lot of the ambience from gameplay, but may increase FPS substantially.
-5) Fabric only - Removing Nicer Skies and Sound Physics Remastered can slightly increase FPS. You can also remove Chunk Fade In.
-6) Fabric only - If you don't like fog, and like having fullbright, add the latest version of [Methane](https://modrinth.com/mod/methane/versions?l=fabric&g=1.19.2) to your Mods folder. Make sure to remove the Starlight mod if you add Methane.
-7) Forge only - Press escape ingame, click Mods, search Forge, click forge-client, and enable Force Threaded Chunk Rendering. This can result in worse FPS or much higher FPS, so it's best to check your FPS before and after.
-8) Open the modpack files, go to the config folder, and find the BetterEnd config. Disable the sulfurWaterColor option. This may decrease CPU usage.
+2) Removing Dynamic Surroundings, Ambient Sounds 5, Presence Footsteps, and Ambient Environment will remove a lot of the ambience from gameplay, but may increase FPS substantially.
+3) Removing Sound Physics Remastered can increase FPS in noisy areas.
+4) Fabric only - Removing Nicer Skies can slightly increase FPS. You can also remove Chunk Fade In.
+5) Fabric only - If you don't like fog, and like having FullBright, add the latest version of [Methane](https://modrinth.com/mod/methane) to your Mods folder. Make sure to remove the Starlight mod if you add Methane.
+6) Forge only - Press escape ingame, click Mods, search Forge, click forge-client, and enable Force Threaded Chunk Rendering. This can result in worse FPS or much higher FPS, so it's best to check your FPS before and after.
+7) Open the modpack files, go to the config folder, and find the BetterEnd config. Disable the sulfurWaterColor option. This may decrease CPU usage.
