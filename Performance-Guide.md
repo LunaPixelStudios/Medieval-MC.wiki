@@ -1,102 +1,80 @@
-**There are a lot of factors that can cause performance issues in your game, the most notably is that you have not set enough RAM for the Modpack. Below is a guide to help you get the best performance out of the Modpack as possible!**
+### Allocate more RAM
+**You may not need to do this, more info [here](https://github.com/LunaPixelStudios/Better-MC/wiki/Dynamic-Resources-Notes)!**
 
----------------------------------------------------------------------------------------------------------------------------------------------------------
+If you don't know how much RAM your device has, read the instructions below:
+1. Open Task Manager (Ctrl + Shift + Esc)
+2. Open the performance tab
+3. Press the memory label, your RAM amount is written in the top right (e.g. 16 GB)
 
-### RAM Allocation
+Rule of thumb for allocating RAM to Minecraft:
+- **Less or equal to 8 GB**: Allocate between 5 GB (5000 MB) to 5.5 GB (5500 MB)
+- **Greater than 8 GB**: Allocate 8 GB (8000 MB) to 10 GB (10000 MB)
 
-#### **Before allocating more RAM, read [this](https://github.com/LunaPixelStudios/Better-MC/wiki/Dynamic-Resources-Notes)!**
+Each launcher has a slightly different way of doing it:
+- AT: https://www.youtube.com/watch?v=UYYwjqBcQMQ
+- CurseForge: https://www.youtube.com/watch?v=P3hd9MKWvXw&t=130s
 
-Find how much RAM your device has (skip if you know)
+***
 
-1) Open Task Manager (Ctrl + Shift + Escape)
-2) Go to the Performance tab at the top
-3) Find the number under Memory (For example 5.8/7.9GB means your device has 8GB. 7.4/15.9GB means you have 16GB)
+### Install an optimized version of Java
+**THIS WILL NOT WORK WITH CURSEFORGE LAUNCHER!**
 
-**If you have 12GB or more, allocate 8000MB of RAM to Minecraft.** <br>
-**If you have 8GB, allocate between 5000MB and 5500MB of RAM to Minecraft.**
+We recommend using [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/) builds of Java and removing all other java versions (temurin will replace them). Download and install the x64 .msi file if you are on Windows.
 
-To allocate ram on CurseForge, use this tutorial: https://www.youtube.com/watch?v=P3hd9MKWvXw&t=130s
-For other launchers, a Google/YouTube search should help, or you can ask in our Discord.
+Depending on which version of Minecraft you are playing, java differs:
+- **1.16.5** requires [Java 11](https://adoptium.net/temurin/releases/?version=11)
+- **1.18.2+** requires [Java 18](https://adoptium.net/temurin/releases/?version=18)
 
-_IF you want to allocate more than 8000MB then we recommend not allocating more than 12000MB. Do not allocate more than 8GB unless your game is actively reaching 8GB of usage. This is because Minecraft will actually perform worse on TOO much ram. Additionally, always leave at least 3-4 GB of ram for your computer to use, otherwise your entire PC, including Minecraft, can run worse._
+***
 
----------------------------------------------------------------------------------------------------------------------------------------------------------
+### Updating GPU drivers
 
-### Java Installation - Further Improve Performance [OPTIONAL]
+If you don't know which GPU you have, read the instructions below:
+1. Open Task Manager (Ctrl + Shift + Esc)
+2. Open the performance tab
+3. Press GPU 0, your GPU is written on the top right (e.g. NVIDIA GeForce GTX 1070 Ti)
 
-There are quite a few Java distributions, none of which are better than [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/). We recommend uninstalling any OTHER versions of java that you have installed, and installing a Temurin build. Different versions of MC require a different version of Java:
-- 1.16.5 requires [Java 11](https://adoptium.net/temurin/releases/?version=11) (or [Java 8](https://adoptium.net/temurin/releases/?version=8) as a fallback)
-- 1.18.2 and 1.19.2 require [Java 18](https://adoptium.net/temurin/releases/?version=18) (or [Java 17](https://adoptium.net/temurin/releases/?version=17) as a fallback)
+*note: It is possible your pc has multiple GPUs (you will see a GPU 0 and GPU 1). usually GPU 1 will be the dedicated (aka usually better) GPU, and it will usually be from either AMD or NVIDIA. Ask staff to clarify if you are confused.*
 
-If you'd like even better performance on 1.16.5, add these Java arguments to the "Java Parameters" section of ATLauncher, and set your Java path to Java 18, instead of 8: https://github.com/embeddedt/ModernFix/wiki/1.16---required-arguments-for-Java-17
-Note that using Java 18 on 1.16.5 may cause issues, but it should work fine.
+Driver downloads by manufacturer:
+- **AMD**: https://www.amd.com/en/support, press *Download Windows Drivers*
+- **Intel**: https://www.intel.com/content/www/us/en/download-center/home.html, press *Get Started* under *Automatically update..*
+- **NVIDIA**: https://www.nvidia.com/Download/index.aspx?lang=en-us, when running, press Express, or if you must use Custom, make sure to select GeForce Experience
 
-When installing Java, simply install and run the 64bit .msi file. Do **not** install the zip.
+***
 
-Note: When installing Temurin, PLEASE MAKE SURE that you select Add to PATH, otherwise you WILL NEED to mess with system path variables. This depends on your OS, and if this is the case please look up a guide on how to change java versions in your path.
+### Using a reliable launcher
+We recommend using ATLauncher as a reliable, effective, and performant launcher. Download the launcher from their website [here](https://atlauncher.com/downloads), follow [this guide](https://atlauncher.com/help/add-account) to add your Minecraft account to the launcher. To install our modpacks:
 
-For your launcher to actually use the newly installed Java version, you will have to set the path within the launcher. This does not work on Curseforge Launcher.
+1. Go to the Packs tab on the right, then click "Curseforge" on the left.
+2. Search the modpack you wish to download.
+3. Click "New Instance". Click "Ok" on the opted out mods warning, then click "Open All" on the manual download screen.
+4. Let the mods download, ATLauncher will grab them from your Downloads folder and automatically add them to the modpack.
+5. Go to the Instances tab, and click "Play" on the modpack you downloaded. If you ever see an "Update" button on the instance, click it.
 
-On ATLauncher: Go to Settings, Java/Minecraft at the top, uncheck "Use Java Provided by Minecraft", select "Browse" next to Java Path, navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "javaw.exe", **not** "java.exe". If you do not see either of these in any of the folders, just make the Browse window say "Look in jdk-xx.x.x.x.xxx-hotspot" at the top, with the x's representing numbers. An example can be seen [here](https://cdn.discordapp.com/attachments/790272038047711242/1111524122376286248/image.png).
+***
 
----------------------------------------------------------------------------------------------------------------------------------------------------------
+### Extra Tips
+#### Using Java 18 on 1.16.5
+*note: This may cause issues, though it is unlikely*
 
-### Launchers
-We don't recommend the use of CurseForge launcher. This is due to the fact that historically, many users have had trouble with CurseForge incorrectly installing the modpack, causing bugs and unintended behaviour, and breaking not only the modpacks but the launcher itself. CurseForge also bundles itself with Overwolf, a bloatware program that uses up a lot of performance on your PC, which can inadvertently affect Minecraft's performance as well.
+Add the following [java arguments](https://github.com/embeddedt/ModernFix/wiki/1.16---required-arguments-for-Java-17) (courtesy of embeddedt) to your launcher, and switch your profile to use Java 18.
 
-To remedy this, we recommend users switch to ATLauncher. The launcher have proven to be more reliable.
+#### Tweaking video settings
+- **Render Distance:** You see less but the tradeoff is higher FPS.
+- **Simulation Distance:** Reduce to lowest value (may break farms, forceload relevant chunks)
+- **Particles:** Decreased or Minimal (may not show some particles)
+- **Entity Distance:** Reduce to 75% at the minimum (too low won't render fireballs from ghasts/blazes until its too late)
 
-You can download ATLauncher from here: https://atlauncher.com/downloads 
-To install on ATLauncher, follow these steps:
-1. Go to https://atlauncher.com/download
-2. Install and run the setup, then open the program.
-3. Login to your Microsoft account that owns the Java Edition of Minecraft from the Accounts tab on the right. This process is 100% safe, as it goes directly through Microsoft. ATLauncher does not see your account credentials. 
-4. Go to the Packs tab on the right, then click "Curseforge" on the left.
-5. Search the modpack you wish to download.
-6. Click "New Instance". Click "Ok" on the opted out mods warning, then click "Open All" on the manual download screen. 
-7. Let the mods download, ATLauncher will grab them from your Downloads folder and automatically add them to the modpack.
-8. Go to the Instances tab, and click "Play" on the modpack you downloaded. If you ever see an "Update" button on the instance, **click it**.
+#### Modifying mod configurations
+ModernFix (config located at `config/modernfix-mixins.properties`):
+- `mixin.perf.dynamic_resources=true`: reduces RAM usage, may cause visual glitches (all our 1.20+ packs have this enabled by default)
+- `mixin.perf.deduplicate_location=true`: may cause longer load times, but reduces ram usage
 
-
----------------------------------------------------------------------------------------------------------------------------------------------------------
-
-### EXTRA
-
-#### Video Settings
-
-There's a few settings you can change that should overall not affect the modpack in any way, while also improving FPS.
-
-- **Render Distance**: _Bump this down to 8 or even lower if you need to_. Do note this will reduce the overall amount of blocks and entities you can see, so try to experiment with it and find a tradeoff.
-- **Simulation Distance**: _Always recommended to push down to the lowest value_. This reduces the overall chunks around you that tick (update for things like crop growth, redstone, mobs, etc), but its still large enough that you probably won't notice it. If you do notice some things stop working, first try and see if you can force-load those chunks before reverting.
-- **Particles to Decreased**: Fairly straightforward. Decreased will NOT remove any particles, it will simply reduce the amount rendered. This can often improve performance heavily, especially in areas with a lot of particle effects.
-- **Entity Distance**: The default at 100% renders entities up to 10 chunks away. Most players don't often need to see mobs from so far away, so _you can safely turn this down to either 75% or even 50%_.
-- **Performance - Increase chunk update threads to 3-4**: This can massively help improve chunk generation times especially when moving fast. Your world should no longer freeze up when trying to generate chunks while you are flying really fast, for example.
-- **Always defer chunk updates**: This option may cause slight instability and has not been tested but in theory it will improve chunk loading speeds.
-
-#### Extra Mods
-
-1. Visit [ModernFix's mod page](https://modrinth.com/mod/modernfix).
-2. Install the newest version of ModernFix that is available for the Minecraft version you are playing.
-3. Right click the modpack, or click the three dots. Then, click `Open Folder`.
-4. Add the new version of ModernFix to the `mods` folder, and, if present, delete the old version that was already installed.
-5. Go back, and go into the `config` folder.
-6. Open the `modernfix-mixins.properties` file with Notepad or any other text editing software. On a new line, add `mixin.perf.dynamic_resources=true`. This will decrease RAM usage substantially but may cause some minor visual issues with modded blocks. If this happens, please report it [here](https://github.com/embeddedt/ModernFix/issues)!
-7. On another new line, you can also add `mixin.perf.deduplicate_location=true` for slightly longer loading times but less RAM usage.
-8. Save and close, and restart your game if you had it open.
-
-#### Task Manager
-
-- If your memory is at high usage, try closing apps that are consuming the most memory (do **not** close "OpenJDK Platform Binary", this is Minecraft!). Take care not to close anything essential for your computer to run.
-- You can set your Minecraft process to high priority, making Windows prioritize it more, which can result in minor FPS improvements. A tutorial can be found here https://www.youtube.com/watch?v=j1Rtd8JiClA 
-- Enabling hardware-accelerated GPU scheduling reduces latency and stuttering and increases FPS across all games. This is on by default for modern GPUs. If you want to enable it, or check if it is enabled, find a tutorial [here](https://www.technewstoday.com/hardware-accelerated-gpu-scheduling-on-or-off/).
-
-#### Removing Mods (LAST RESORT)
-
-Some additional things you can do to increase FPS, but can cause unwanted side effects. These should be last resort:
-1) Remove the Dynamic Lights mod. If you are playing Fabric, this is called LambDynamicLights. On Forge, it is called Magnesium & Rubidium Dynamic Lights.
-2) Removing Dynamic Surroundings, Ambient Sounds 5, Presence Footsteps, and Ambient Environment will remove a lot of the ambience from gameplay, but may increase FPS substantially.
-3) Removing Sound Physics Remastered can increase FPS in noisy areas.
-4) Fabric only - Removing Nicer Skies can slightly increase FPS. You can also remove Chunk Fade In.
-5) Fabric only - If you don't like fog, and like having FullBright, add the latest version of [Methane](https://modrinth.com/mod/methane) to your Mods folder. Make sure to remove the Starlight mod if you add Methane.
-6) Forge only - Press escape ingame, click Mods, search Forge, click forge-client, and enable Force Threaded Chunk Rendering. This can result in worse FPS or much higher FPS, so it's best to check your FPS before and after.
-7) Open the modpack files, go to the config folder, and find the BetterEnd config. Disable the sulfurWaterColor option. This may decrease CPU usage.
+#### Changing Windows settings
+- Enable hardware-accelerated GPU scheduling, details can be found [here](https://www.technewstoday.com/hardware-accelerated-gpu-scheduling-on-or-off/)
+- Set process priority to high, a tutorial for making it permanent can be found [here](https://www.youtube.com/watch?v=j1Rtd8JiClA)
+- Disable unnecessary startup apps from task manager:
+  - Open Task Manager (Ctrl + Shift + Esc)
+  - Navigate to Startup apps
+  - Disable anything non-essential (this does not delete the program, it just prevents it from using system resources by automatically running)
