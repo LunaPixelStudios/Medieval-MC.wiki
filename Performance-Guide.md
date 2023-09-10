@@ -19,12 +19,17 @@ Each launcher has a slightly different way of doing it:
 ### Install an optimized version of Java
 **THIS WILL NOT WORK WITH CURSEFORGE LAUNCHER!**
 
-We recommend using [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/) builds of Java and removing all other java versions (temurin will replace them). Download and install the x64 .msi file if you are on Windows.
+We recommend using [Eclipse Adoptium/Temurin](https://adoptium.net/temurin/releases/) builds of Java and removing all other Java versions present on your computer. Download and run the x64 .msi file, if you are on Windows.
 
-Depending on which version of Minecraft you are playing, java differs:
+Depending on which version of Minecraft you are playing, the version of Java to use differs:
 - **1.16.5** requires [Java 11](https://adoptium.net/temurin/releases/?version=11)
 - **1.18.2+** requires [Java 18](https://adoptium.net/temurin/releases/?version=18)
 
+Once you have installed the optimized build of Java, you need to tell your game to use it.
+
+On ATLauncher: Go to Settings, Java/Minecraft at the top, uncheck "Use Java Provided by Minecraft", select "Browse" next to Java Path, navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "javaw.exe", **not** "java.exe". If you do not see either of these in any of the folders, just make the Browse window say "Look in jdk-xx.x.x.x.xxx-hotspot" at the top, with the x's representing numbers. An example can be seen [here](https://cdn.discordapp.com/attachments/790272038047711242/1111524122376286248/image.png).
+
+Make sure to uncheck the "Use Java Provided by Minecraft" checkbox.
 ***
 
 ### Updating GPU drivers
