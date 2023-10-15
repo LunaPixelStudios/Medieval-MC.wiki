@@ -33,19 +33,22 @@ Make sure to uncheck the "Use Java Provided by Minecraft" checkbox.
 ***
 
 ### Updating GPU drivers
+Updating GPU drivers will ensure you have the latest performance boosts provided by your GPU vendor.
 
 If you don't know which GPU you have, read the instructions below:
 1. Open Task Manager (Ctrl + Shift + Esc)
 2. Open the performance tab
 3. Press GPU 0, your GPU is written on the top right (e.g. NVIDIA GeForce GTX 1070 Ti)
 
-*note: It is possible your pc has multiple GPUs (you will see a GPU 0 and GPU 1). usually GPU 1 will be the dedicated (aka usually better) GPU, and it will usually be from either AMD or NVIDIA. Ask staff to clarify if you are confused.*
+*note: It is possible your pc has multiple GPUs (you will see a GPU 0 and GPU 1). usually GPU 1 will be the dedicated (aka usually better) GPU, and it will usually be from either AMD or NVIDIA.*
 
 Driver downloads by manufacturer:
 - **AMD**: https://www.amd.com/en/support, press *Download Windows Drivers*
 - **Intel**: https://www.intel.com/content/www/us/en/download-center/home.html, press *Get Started* under *Automatically update..*
 - **NVIDIA**: https://www.nvidia.com/Download/index.aspx?lang=en-us, when running, press Express, or if you must use Custom, make sure to select GeForce Experience
 
+
+On a similar note, [this simple tweak](https://gist.github.com/KhanhPham05/30cad61653fbce7a7b79558340ee608c) can improve performance substantially.
 ***
 
 ### Using a reliable launcher
