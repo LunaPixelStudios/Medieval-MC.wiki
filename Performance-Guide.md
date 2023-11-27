@@ -25,11 +25,15 @@ Depending on which version of Minecraft you are playing, the version of Java to 
 - **1.16.5** requires [Java 11](https://adoptium.net/temurin/releases/?version=11)
 - **1.18.2+** requires [Java 18](https://adoptium.net/temurin/releases/?version=18)
 
+If you plan on developing mods of your own at some point, install the JDK, or Java Development Kit. If you are simply a user and do not wish to develop mods, install the JRE. 
+
 Once you have installed the optimized build of Java, you need to tell your game to use it.
 
 On ATLauncher: Go to Settings, Java/Minecraft at the top, uncheck "Use Java Provided by Minecraft", select "Browse" next to Java Path, navigate to Program Files and find the folder named "Eclipse Adoptium". Double click "javaw.exe", **not** "java.exe". If you do not see either of these in any of the folders, just make the Browse window say "Look in jdk-xx.x.x.x.xxx-hotspot" at the top, with the x's representing numbers. An example can be seen [here](https://cdn.discordapp.com/attachments/790272038047711242/1111524122376286248/image.png).
 
 Make sure to uncheck the "Use Java Provided by Minecraft" checkbox.
+
+For a bigger performance boost, you can use special Java arguments - instructions for how Java should run the game. [This guide by Mukul1127](https://github.com/Mukul1127/Minecraft-Performance-Flags-Benchmarks) appears to be the most updated. If you find any issues that you can verify are happening due to the provided args, report it on [their Issues tab](https://github.com/Mukul1127/Minecraft-Performance-Flags-Benchmarks/issues)
 ***
 
 ### Updating GPU drivers
