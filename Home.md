@@ -1,3 +1,6 @@
+# Github Issues are closed until after Christmas/New Years. Please use the discord for help.
+
+
 [Performance Guide](https://github.com/LunaPixelStudios/Medieval-MC/wiki/Performance-Guide)
 
 
