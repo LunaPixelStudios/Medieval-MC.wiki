@@ -80,13 +80,58 @@ Add the following [java arguments](https://github.com/embeddedt/ModernFix/wiki/1
 
 #### Modifying mod configurations
 ModernFix (config located at `config/modernfix-mixins.properties`):
-- `mixin.perf.dynamic_resources=true`: reduces RAM usage, may cause visual glitches (all our 1.20+ packs have this enabled by default)
+- `mixin.perf.dynamic_resources=true`: reduces RAM usage, may cause visual glitches (all of our 1.20+ packs have this enabled by default)
 - `mixin.perf.deduplicate_location=true`: may cause longer load times, but reduces ram usage
+- `mixin.perf.faster_item_rendering=true`: triples your FPS when your inventory is open, but may cause minor visual glitches
+If you encounter any issues caused by these config options, please report them [here](https://github.com/embeddedt/ModernFix/issues)
+
+## FOV Scale
+The following only applies to 1.19.2 & 1.20.1 Fabric and Forge:
+1. Install the latest version of BadOptimizations [here](https://modrinth.com/mod/badoptimizations/versions). Make sure the version you download is for the same modloader and Minecraft version that the modpack is on. For example, BMC1 Fabric users would install the 1.19.2 Fabric version of the mod.
+2. Navigate to the mods folder. Most launchers have a [Open Folder](https://github.com/LunaPixelStudios/Better-MC/assets/112908845/cab62c68-6acd-4009-83d9-478f2616b42c) option for easy access. 
+Alternatively, you can launch the game, go to the "Resourcepacks" tab in Options and then click "Open Resourcepacks Folder". Go to the main modpack directory from there, and then find the "mods folder".
+3. Drag the jar file you installed from Step 1 into the mods folder. Make sure to delete the previous version of BadOptimizations, if another version was present.
+4. Relaunch the game, and navigate to Options again. Here, you can set your FOV Scale to 0%. The BadOptimizations mod will prevent any FOV calculations from happening with this setting set to 0%, which should give a performance boost.
+
+## Disabling the FPS Counter
+
+By installing the BadOptimizations mod (as detailed under the "FOV Scale" section), following these instructions will improve FPS even more.
+
+The way that Minecraft renders text is *very* inefficient. Having the ingame FPS counter enabled, or having the F3 debug menu open will decrease FPS by a lot. While we do use mods that help speed up text rendering, these mods can only do so much to help.
+Keeping any form of ingame FPS counter disabled will improve FPS. You can use external tools like [FrameView](https://www.nvidia.com/en-us/geforce/technologies/frameview/) to measure FPS in a more efficient way.
 
 #### Changing Windows settings
-- Enable hardware-accelerated GPU scheduling, details can be found [here](https://www.technewstoday.com/hardware-accelerated-gpu-scheduling-on-or-off/)
+- Enable hardware-accelerated GPU scheduling, details can be found [here](https://www.technewstoday.com/hardware-accelerated-gpu-scheduling-on-or-off/). Note that this can make games run worse for some people, so do a benchmark before & after enabling.
 - Set process priority to high, a tutorial for making it permanent can be found [here](https://www.youtube.com/watch?v=j1Rtd8JiClA)
 - Disable unnecessary startup apps from task manager:
   - Open Task Manager (Ctrl + Shift + Esc)
   - Navigate to Startup apps
-  - Disable anything non-essential (this does not delete the program, it just prevents it from using system resources by automatically running)
+  - Disable anything non-essential (this does not delete the program, it just prevents it from using system resources)
+
+## Using Lossless Scaling (Paid Software)
+As an extra, mainly if playing with shaders, you can purchase the [Lossless Scaling app on Steam](https://store.steampowered.com/app/993090/Lossless_Scaling/).
+
+Lossless Scaling is a simple yet powerful tool that allows you to upscale any game, including Minecraft. But its best feature is the new **Frame Generation** option, similar to FSR3's and DLSS3 FG, without the need of a RTX 4000 card or a 7XXX series AMD card.
+
+By just using Frame Generation you can potentially double your FPS, the only requirement is that you can get half of your refresh rate as stable FPS. If you have 60hz, you should have stable 30 fps at all times, 72 fps in the case of 144hz, etc.
+
+The downsides of Frame Generation is that you might notice slight input lag, which is mostly noticeable in lower end PCs, and small artifacts may appear when moving your camera rapidly, but it is not game breaking and from our tests it is definetly worth it for its price; as it's only 5 USD.
+
+### How to set up Frame Generation with Lossless Scaling
+1. Enter the app's settings and select a hotkey
+
+![Choosing a hotkey](https://cdn.discordapp.com/attachments/1050578253489917992/1196719628165054484/image.png)
+
+
+2. Enable "LSFG" under Frame Generation
+
+![Enabling frame gen](https://cdn.discordapp.com/attachments/1050578253489917992/1196719899909824582/image.png)
+
+
+3. Get in game and limit your FPS to half of your refresh rate (30 if 60hz, 72 if 144hz, 83 if 165hz, etc). Make sure VSync is also disabled.
+
+
+4. Press the hotkey assigned to lossless scaling with the game windowed, it will get in fullscreen after it is enabled.
+
+
+5. Frame Generation is enabled!
